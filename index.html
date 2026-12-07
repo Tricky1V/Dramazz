@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0b10" />
+  <meta name="description" content="Discover Asian dramas, track new episodes and find where to stream in India with Dramazz." />
+  <title>Dramazz — your next obsession</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Dramazz home"><span class="brand-mark">d</span><span>dramazz<span class="brand-period">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="nav-link active" href="#discover">Discover</a><a class="nav-link" id="collectionLink" href="#discover">My collection <span id="collectionCount">0</span></a><a class="nav-link" href="#airing">Airing this week</a></nav>
+    <div class="top-actions"><button class="icon-btn mobile-search-toggle" id="mobileSearchToggle" aria-label="Show search">⌕</button><button class="profile-btn" id="dataDeskBtn"><span class="spark">✳</span> Data desk <span class="tiny-dot"></span></button><div class="avatar">D</div></div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Featured drama">
+      <div class="hero-art art-celestial"><div class="hero-orb"></div><div class="hero-silhouette"></div><span class="art-label">A DRAMAZZ PICK</span></div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> YOUR NEXT OBSESSION STARTS HERE</div><h1>Stories worth<br><em>staying up for.</em></h1><p>Find your next favourite across Korea, Japan, China and Thailand — and know exactly where to watch in India.</p><div class="hero-cta"><button class="primary-btn" id="exploreBtn">Explore dramas <span>↗</span></button><span class="hero-note"><span class="sample-dot"></span> Sample release data</span></div></div>
+      <div class="hero-side-note">DRAMA DISCOVERY, ALL IN ONE PLACE <span>✳</span></div>
+      <div class="hero-pagination"><span class="page-active"></span><span></span><span></span><small>01 / 03</small></div>
+    </section>
+
+    <section class="content-wrap" id="discover">
+      <div class="section-heading"><div><div class="section-kicker">THE GOOD STUFF</div><h2>Find your next <span>favourite.</span></h2></div><a class="text-link" href="#airing">See this week’s schedule <span>↗</span></a></div>
+      <div class="controls-row">
+        <div class="language-filters" id="languageFilters" role="group" aria-label="Filter by language"><button class="filter-chip active" data-language="All">All dramas <span>✳</span></button><button class="filter-chip" data-language="Korean">🇰🇷 Korean</button><button class="filter-chip" data-language="Japanese">🇯🇵 Japanese</button><button class="filter-chip" data-language="Chinese">🇨🇳 Chinese</button><button class="filter-chip" data-language="Thai">🇹🇭 Thai</button></div>
+        <label class="search-box" id="searchBox"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search dramas, genres…" autocomplete="off" /><kbd>⌘ K</kbd></label>
+      </div>
+      <div class="filter-subrow"><div class="filter-summary"><span class="soft-square">▦</span><span id="resultCount">Showing all dramas</span><span class="sample-pill">SAMPLE DATA</span></div><label class="sort-control">Sort by <select id="sortSelect" aria-label="Sort dramas"><option value="featured">Featured</option><option value="upcoming">Coming soon</option><option value="airing">Currently airing</option><option value="title">Title A–Z</option></select><span class="chevron">⌄</span></label></div>
+      <div class="drama-grid" id="dramaGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><div class="empty-icon">⌕</div><h3>No dramas found</h3><p>Try another title, language or streaming platform.</p><button class="text-link" id="clearFilters">Clear filters ↗</button></div>
+    </section>
+
+    <section class="schedule-section" id="airing"><div class="schedule-inner"><div class="section-heading"><div><div class="section-kicker">DON’T MISS A DROP</div><h2>This week on <span>air.</span></h2></div><span class="week-chip"><span class="live-dot"></span> INDIA TIME · IST</span></div><div class="schedule-strip" id="scheduleStrip"></div><p class="schedule-footnote">Release days and timings shown are illustrative sample data. Check each streaming platform for the latest availability.</p></div></section>
+    <section class="bottom-note"><span class="note-spark">✳</span><p>Made for the “just one more episode” crowd.</p><a href="#top">Back to top ↑</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">d</span><span>dramazz<span class="brand-period">.</span></span></a><span>Discover your next story. <span class="sample-pill">PROTOTYPE · SAMPLE DATA</span></span><span>Made for drama people <span class="heart">♥</span></span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><button class="modal-close" id="modalClose" aria-label="Close details">×</button><div id="modalContent"></div></section></div>
+  <aside class="toast" id="toast" role="status"></aside>
+  <script src="app.js"></script>
+</body>
+</html>
